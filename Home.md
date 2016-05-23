@@ -1,3 +1,7 @@
-Welcome to the Islandtopia wiki!
+Welcome to the Islandtopia wiki! This is for internal use. 
 
-[[images]]
+[[Character Animations]]
+
+[[Scenes]]
+
+[[Level 1]]
